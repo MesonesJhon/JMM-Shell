@@ -65,7 +65,7 @@ En **Configuración → Otros programas**:
 
 ## Actualizaciones
 
-Una vez al día mira si hay una versión nueva en esta página y te lo dice; la instalas tú con un clic. Antes comprueba su **firma digital** (Ed25519): si no la
+Al abrirla, y cada 15 minutos mientras la usas, mira si hay una versión nueva en esta página y te lo dice; la instalas tú con un clic. Antes comprueba su **firma digital** (Ed25519): si no la
 hizo el autor, no la instala. Las ventanas abiertas siguen con la versión anterior hasta que las cierres. Se puede apagar en la configuración.
 
 Lo que cambió en cada versión está en [CAMBIOS.md](CAMBIOS.md).

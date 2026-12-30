@@ -1,5 +1,13 @@
 # Cambios de JMM Shell
 
+## 0.7.5
+Los avisos de versión nueva llegan en minutos, no al día siguiente.
+
+**Mejorado**
+- Busca versiones nuevas al abrir la terminal y cada 15 minutos mientras la usas. Antes lo hacía una vez al día.
+- También avisa dentro de Antigravity sin tener que reiniciarlo. Cada versión se anuncia una sola vez; el botón **Actualizar** se queda a la vista.
+- Casi no gasta: cada búsqueda descarga menos de 1 KB.
+
 ## 0.7.4
 Corrige el rayo del prompt y el estado de Antigravity IDE en la configuración.
 
