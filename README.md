@@ -58,7 +58,7 @@ cuando quieras. Las sugerencias necesitan PowerShell 7.4 o posterior.
 
 En **Configuración → Otros programas**:
 
-- **Antigravity IDE:** agrega una pestaña JMM Shell a su panel de abajo, con tu tema, fuente y fondo. Ctrl+J la muestra y la oculta.
+- **Antigravity IDE:** agrega una pestaña JMM Shell a su panel de abajo, con tu tema, fuente y fondo. Ctrl+J la muestra y la oculta. Si no lo encuentra, pulsa **Elegir** y señala su acceso directo.
 - **RustyFiles:** su botón de terminal abre JMM Shell en esa carpeta.
 - **[JMM Desktop](https://github.com/MesonesJhon/JMM-Desktop):** tu personaje celebra cuando sale bien lo que compilas o subes y te avisa si falla. Solo
   recibe el nombre del programa (y, con git, la acción), si salió bien y cuánto tardó.
@@ -68,7 +68,7 @@ En **Configuración → Otros programas**:
 Una vez al día mira si hay una versión nueva en esta página y te lo dice; la instalas tú con un clic. Antes comprueba su **firma digital** (Ed25519): si no la
 hizo el autor, no la instala. Las ventanas abiertas siguen con la versión anterior hasta que las cierres. Se puede apagar en la configuración.
 
-Lo que cambió en cada versión está en [Releases](https://github.com/MesonesJhon/JMM-Shell/releases).
+Lo que cambió en cada versión está en [CAMBIOS.md](CAMBIOS.md).
 
 ## Cómo funciona por dentro
 
